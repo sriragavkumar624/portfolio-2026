@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix portfolio run dev",
+    "build": "npm --prefix portfolio run build",
+    "preview": "npm --prefix portfolio run preview"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "@tailwindcss/vite": "^4.3.3",
+    "framer-motion": "^12.42.2",
+    "react-icons": "^5.7.0",
+    "react-scroll": "^1.9.3",
+    "react-tsparticles": "^2.12.2",
+    "tailwindcss": "^4.3.3",
+    "tsparticles": "^4.3.2"
+  }
+}
