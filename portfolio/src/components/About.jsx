@@ -9,25 +9,25 @@ const About = () => {
 
   const highlightCards = [
     {
-      icon: <FaGraduationCap className={`text-3xl ${theme === 'dark' ? 'text-blue-400' : 'text-red-600'}`} />,
+      icon: <FaGraduationCap className={`text-3xl ${theme === 'dark' ? 'text-amber-400' : 'text-red-600'}`} />,
       title: "Education",
       subtitle: personalInfo.education.degree,
       description: `${personalInfo.education.institution}, ${personalInfo.education.location}`,
     },
     {
-      icon: <FaLaptopCode className={`text-3xl ${theme === 'dark' ? 'text-purple-400' : 'text-rose-600'}`} />,
+      icon: <FaLaptopCode className={`text-3xl ${theme === 'dark' ? 'text-yellow-400' : 'text-rose-600'}`} />,
       title: "Frontend & Angular",
       subtitle: "UI & Modern Web Apps",
       description: "Crafting intuitive web applications using React, Angular, and modern CSS architecture.",
     },
     {
-      icon: <FaGamepad className={`text-3xl ${theme === 'dark' ? 'text-pink-400' : 'text-red-500'}`} />,
+      icon: <FaGamepad className={`text-3xl ${theme === 'dark' ? 'text-amber-300' : 'text-red-500'}`} />,
       title: "Future Aspirations",
       subtitle: "Game Development",
       description: "Passionate about graphics programming, interactive mechanics, and game engines.",
     },
     {
-      icon: <FaRocket className={`text-3xl ${theme === 'dark' ? 'text-emerald-400' : 'text-emerald-600'}`} />,
+      icon: <FaRocket className={`text-3xl ${theme === 'dark' ? 'text-yellow-500' : 'text-emerald-600'}`} />,
       title: "Innovation Focus",
       subtitle: "Smart Engineering",
       description: "Building smart IoT and real-time monitoring solutions to solve real-world problems.",
@@ -36,7 +36,7 @@ const About = () => {
 
   return (
     <section id="about" className={`py-24 relative z-10 border-t border-b ${
-      theme === 'dark' ? 'bg-slate-950/60 border-slate-900' : 'bg-slate-50 border-red-100'
+      theme === 'dark' ? 'bg-[#0a0a0a]/90 border-amber-500/15' : 'bg-slate-50 border-red-100'
     }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
@@ -49,19 +49,19 @@ const About = () => {
           className="text-center space-y-3 mb-16"
         >
           <span className={`text-xs sm:text-sm font-semibold tracking-widest uppercase ${
-            theme === 'dark' ? 'text-purple-400' : 'text-red-600'
+            theme === 'dark' ? 'text-amber-400' : 'text-red-600'
           }`}>
             Get To Know Me
           </span>
           <h2 className={`text-3xl sm:text-5xl font-extrabold ${theme === 'dark' ? 'text-white' : 'text-slate-900'}`}>
             About <span className={`bg-clip-text text-transparent ${
               theme === 'dark'
-                ? 'bg-gradient-to-r from-blue-400 to-purple-500'
+                ? 'bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-600'
                 : 'bg-gradient-to-r from-red-600 to-rose-600'
             }`}>Me</span>
           </h2>
           <div className={`w-20 h-1 mx-auto rounded-full ${
-            theme === 'dark' ? 'bg-gradient-to-r from-blue-500 to-purple-600' : 'bg-gradient-to-r from-red-500 to-rose-600'
+            theme === 'dark' ? 'bg-gradient-to-r from-amber-300 via-yellow-500 to-amber-600' : 'bg-gradient-to-r from-red-500 to-rose-600'
           }`} />
         </motion.div>
 
@@ -80,32 +80,32 @@ const About = () => {
               <h3 className={`text-2xl font-bold mb-4 flex items-center gap-3 ${
                 theme === 'dark' ? 'text-white' : 'text-slate-900'
               }`}>
-                <FaCode className={theme === 'dark' ? 'text-purple-400' : 'text-red-600'} />
+                <FaCode className={theme === 'dark' ? 'text-amber-400' : 'text-red-600'} />
                 Engineering Passionate & Frontend Enthusiast
               </h3>
 
               <p className={`leading-relaxed text-base sm:text-lg mb-4 font-light ${
-                theme === 'dark' ? 'text-slate-300' : 'text-slate-700'
+                theme === 'dark' ? 'text-neutral-300' : 'text-slate-700'
               }`}>
-                I am an <strong className={theme === 'dark' ? 'text-purple-300' : 'text-red-700 font-semibold'}>{personalInfo.role}</strong> pursuing my degree at{' '}
-                <span className={theme === 'dark' ? 'text-blue-300' : 'text-red-600 font-medium'}>{personalInfo.education.institution}</span> in {personalInfo.education.location}.
+                I am an <strong className={theme === 'dark' ? 'text-amber-300' : 'text-red-700 font-semibold'}>{personalInfo.role}</strong> pursuing my degree at{' '}
+                <span className={theme === 'dark' ? 'text-yellow-300' : 'text-red-600 font-medium'}>{personalInfo.education.institution}</span> in {personalInfo.education.location}.
               </p>
 
               <p className={`leading-relaxed text-sm sm:text-base font-light mb-6 ${
-                theme === 'dark' ? 'text-slate-400' : 'text-slate-600'
+                theme === 'dark' ? 'text-neutral-400' : 'text-slate-600'
               }`}>
                 My technical journey centers on web application engineering—mastering component architecture, reactive data flows in Angular & React, dynamic UI animations, and clean responsive styling. I enjoy transforming complex problems into elegant, user-centric software solutions.
               </p>
 
               <div className={`pt-4 border-t flex flex-wrap items-center gap-6 text-sm ${
-                theme === 'dark' ? 'border-slate-800/80 text-slate-300' : 'border-red-100 text-slate-700'
+                theme === 'dark' ? 'border-amber-500/15 text-neutral-300' : 'border-red-100 text-slate-700'
               }`}>
                 <div className="flex items-center gap-2">
-                  <FaGraduationCap className={theme === 'dark' ? 'text-purple-400' : 'text-red-600'} />
+                  <FaGraduationCap className={theme === 'dark' ? 'text-amber-400' : 'text-red-600'} />
                   <span>{personalInfo.education.degree}</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <FaMapMarkerAlt className={theme === 'dark' ? 'text-pink-400' : 'text-rose-600'} />
+                  <FaMapMarkerAlt className={theme === 'dark' ? 'text-yellow-400' : 'text-rose-600'} />
                   <span>{personalInfo.education.location}</span>
                 </div>
               </div>
@@ -128,8 +128,8 @@ const About = () => {
                 <div>
                   <div className="mb-4">{card.icon}</div>
                   <h4 className={`text-lg font-bold mb-1 ${theme === 'dark' ? 'text-white' : 'text-slate-900'}`}>{card.title}</h4>
-                  <p className={`text-xs font-semibold mb-2 ${theme === 'dark' ? 'text-purple-300' : 'text-red-600'}`}>{card.subtitle}</p>
-                  <p className={`text-xs leading-relaxed font-light ${theme === 'dark' ? 'text-slate-400' : 'text-slate-600'}`}>{card.description}</p>
+                  <p className={`text-xs font-semibold mb-2 ${theme === 'dark' ? 'text-amber-300' : 'text-red-600'}`}>{card.subtitle}</p>
+                  <p className={`text-xs leading-relaxed font-light ${theme === 'dark' ? 'text-neutral-400' : 'text-slate-600'}`}>{card.description}</p>
                 </div>
               </div>
             ))}

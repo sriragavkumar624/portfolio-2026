@@ -14,7 +14,7 @@ const Projects = () => {
 
   return (
     <section id="projects" className={`py-24 relative z-10 ${
-      theme === 'dark' ? 'bg-black' : 'bg-white'
+      theme === 'dark' ? 'bg-[#050505]' : 'bg-white'
     }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
@@ -27,19 +27,19 @@ const Projects = () => {
           className="text-center space-y-3 mb-16"
         >
           <span className={`text-xs sm:text-sm font-semibold tracking-widest uppercase ${
-            theme === 'dark' ? 'text-blue-400' : 'text-red-600'
+            theme === 'dark' ? 'text-amber-400' : 'text-red-600'
           }`}>
             Portfolio Showcase
           </span>
           <h2 className={`text-3xl sm:text-5xl font-extrabold ${theme === 'dark' ? 'text-white' : 'text-slate-900'}`}>
             Featured <span className={`bg-clip-text text-transparent ${
               theme === 'dark'
-                ? 'bg-gradient-to-r from-blue-400 to-purple-500'
+                ? 'bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-600'
                 : 'bg-gradient-to-r from-red-600 to-rose-600'
             }`}>Projects</span>
           </h2>
           <div className={`w-20 h-1 mx-auto rounded-full ${
-            theme === 'dark' ? 'bg-gradient-to-r from-blue-500 to-purple-600' : 'bg-gradient-to-r from-red-500 to-rose-600'
+            theme === 'dark' ? 'bg-gradient-to-r from-amber-300 via-yellow-500 to-amber-600' : 'bg-gradient-to-r from-red-500 to-rose-600'
           }`} />
         </motion.div>
 
@@ -59,16 +59,16 @@ const Projects = () => {
                 <div>
                   {/* Top Bar */}
                   <div className="flex items-center justify-between mb-6">
-                    <div className={`w-12 h-12 rounded-2xl flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform duration-300 ${
+                    <div className={`w-12 h-12 rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300 ${
                       theme === 'dark'
-                        ? 'bg-gradient-to-tr from-blue-600 to-purple-600 shadow-purple-500/30'
-                        : 'bg-gradient-to-tr from-red-600 to-rose-500 shadow-red-500/30'
+                        ? 'bg-gradient-to-tr from-amber-400 to-yellow-600 text-neutral-950 shadow-amber-500/30'
+                        : 'bg-gradient-to-tr from-red-600 to-rose-500 text-white shadow-red-500/30'
                     }`}>
                       <IconComp className="text-2xl" />
                     </div>
                     <span className={`px-3 py-1 rounded-full border text-xs font-medium ${
                       theme === 'dark'
-                        ? 'bg-purple-950/60 border-purple-500/30 text-purple-300'
+                        ? 'bg-amber-500/10 border-amber-500/30 text-amber-300'
                         : 'bg-red-50 border-red-200 text-red-700'
                     }`}>
                       {project.category}
@@ -78,7 +78,7 @@ const Projects = () => {
                   {/* Title */}
                   <h3 className={`text-xl sm:text-2xl font-bold mb-3 transition-colors ${
                     theme === 'dark'
-                      ? 'text-white group-hover:text-blue-300'
+                      ? 'text-white group-hover:text-amber-300'
                       : 'text-slate-900 group-hover:text-red-600'
                   }`}>
                     {project.title}
@@ -86,7 +86,7 @@ const Projects = () => {
 
                   {/* Description */}
                   <p className={`text-sm sm:text-base leading-relaxed mb-6 font-light ${
-                    theme === 'dark' ? 'text-slate-300' : 'text-slate-600'
+                    theme === 'dark' ? 'text-neutral-300' : 'text-slate-600'
                   }`}>
                     {project.description}
                   </p>
@@ -100,7 +100,7 @@ const Projects = () => {
                         key={tag}
                         className={`px-3 py-1 rounded-lg border text-xs font-mono ${
                           theme === 'dark'
-                            ? 'bg-slate-900 border-slate-800 text-slate-300'
+                            ? 'bg-neutral-950 border-amber-500/20 text-amber-200/90'
                             : 'bg-red-50/80 border-red-200 text-slate-700'
                         }`}
                       >
@@ -111,14 +111,14 @@ const Projects = () => {
 
                   {/* Links */}
                   <div className={`flex items-center gap-4 pt-4 border-t ${
-                    theme === 'dark' ? 'border-slate-800/80' : 'border-red-100'
+                    theme === 'dark' ? 'border-amber-500/15' : 'border-red-100'
                   }`}>
                     <a
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
                       className={`inline-flex items-center gap-2 text-xs sm:text-sm font-semibold transition-colors ${
-                        theme === 'dark' ? 'text-slate-300 hover:text-white' : 'text-slate-700 hover:text-red-600'
+                        theme === 'dark' ? 'text-neutral-300 hover:text-amber-200' : 'text-slate-700 hover:text-red-600'
                       }`}
                     >
                       <FaGithub className="text-lg" />
@@ -129,7 +129,7 @@ const Projects = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       className={`inline-flex items-center gap-2 text-xs sm:text-sm font-semibold transition-colors ml-auto ${
-                        theme === 'dark' ? 'text-purple-400 hover:text-purple-300' : 'text-red-600 hover:text-rose-600'
+                        theme === 'dark' ? 'text-amber-400 hover:text-amber-300' : 'text-red-600 hover:text-rose-600'
                       }`}
                     >
                       <span>Live Preview</span>

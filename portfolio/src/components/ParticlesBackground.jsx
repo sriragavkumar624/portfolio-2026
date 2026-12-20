@@ -11,10 +11,10 @@ const ParticlesBackground = () => {
   }, []);
 
   const particleColors = theme === 'dark'
-    ? ['#3b82f6', '#8b5cf6', '#ec4899']
+    ? ['#fde047', '#d4af37', '#b45309']
     : ['#ef4444', '#dc2626', '#f43f5e'];
 
-  const linkColor = theme === 'dark' ? '#8b5cf6' : '#ef4444';
+  const linkColor = theme === 'dark' ? '#d4af37' : '#ef4444';
 
   return (
     <Particles

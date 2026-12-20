@@ -24,16 +24,16 @@ export const personalInfo = {
 };
 
 export const skillsData = [
-  { name: "React", category: "Frontend", level: 90, icon: "FaReact", color: "from-cyan-400 to-blue-500" },
-  { name: "Angular", category: "Frontend", level: 85, icon: "FaAngular", color: "from-red-500 to-rose-600" },
+  { name: "React", category: "Frontend", level: 90, icon: "FaReact", color: "from-amber-300 via-yellow-500 to-amber-600" },
+  { name: "Angular", category: "Frontend", level: 85, icon: "FaAngular", color: "from-amber-300 via-yellow-500 to-amber-600" },
   { name: "JavaScript", category: "Languages", level: 88, icon: "FaJs", color: "from-yellow-400 to-amber-500" },
-  { name: "HTML5", category: "Frontend", level: 95, icon: "FaHtml5", color: "from-orange-500 to-amber-600" },
-  { name: "CSS3", category: "Frontend", level: 90, icon: "FaCss3Alt", color: "from-blue-500 to-indigo-600" },
-  { name: "Python", category: "Languages", level: 80, icon: "FaPython", color: "from-blue-400 to-yellow-400" },
-  { name: "SQL", category: "Database", level: 78, icon: "FaDatabase", color: "from-emerald-400 to-teal-600" },
-  { name: "Java", category: "Languages", level: 75, icon: "FaJava", color: "from-red-400 to-orange-500" },
-  { name: "Git", category: "Tools", level: 85, icon: "FaGitAlt", color: "from-orange-600 to-red-600" },
-  { name: "GitHub", category: "Tools", level: 88, icon: "FaGithub", color: "from-purple-400 to-indigo-500" }
+  { name: "HTML5", category: "Frontend", level: 95, icon: "FaHtml5", color: "from-amber-400 to-yellow-600" },
+  { name: "CSS3", category: "Frontend", level: 90, icon: "FaCss3Alt", color: "from-amber-300 via-yellow-500 to-amber-600" },
+  { name: "Python", category: "Languages", level: 80, icon: "FaPython", color: "from-yellow-300 to-amber-600" },
+  { name: "SQL", category: "Database", level: 78, icon: "FaDatabase", color: "from-amber-300 via-yellow-500 to-amber-600" },
+  { name: "Java", category: "Languages", level: 75, icon: "FaJava", color: "from-amber-400 to-yellow-600" },
+  { name: "Git", category: "Tools", level: 85, icon: "FaGitAlt", color: "from-amber-400 to-yellow-600" },
+  { name: "GitHub", category: "Tools", level: 88, icon: "FaGithub", color: "from-amber-300 via-yellow-500 to-amber-600" }
 ];
 
 export const internshipData = [

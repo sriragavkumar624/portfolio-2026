@@ -9,7 +9,7 @@ const Achievements = () => {
 
   return (
     <section id="achievements" className={`py-24 relative z-10 ${
-      theme === 'dark' ? 'bg-black' : 'bg-white'
+      theme === 'dark' ? 'bg-[#050505]' : 'bg-white'
     }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
@@ -22,19 +22,19 @@ const Achievements = () => {
           className="text-center space-y-3 mb-16"
         >
           <span className={`text-xs sm:text-sm font-semibold tracking-widest uppercase ${
-            theme === 'dark' ? 'text-blue-400' : 'text-red-600'
+            theme === 'dark' ? 'text-amber-400' : 'text-red-600'
           }`}>
             Honors & Awards
           </span>
           <h2 className={`text-3xl sm:text-5xl font-extrabold ${theme === 'dark' ? 'text-white' : 'text-slate-900'}`}>
             Key <span className={`bg-clip-text text-transparent ${
               theme === 'dark'
-                ? 'bg-gradient-to-r from-blue-400 to-purple-500'
+                ? 'bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-600'
                 : 'bg-gradient-to-r from-red-600 to-rose-600'
             }`}>Achievements</span>
           </h2>
           <div className={`w-20 h-1 mx-auto rounded-full ${
-            theme === 'dark' ? 'bg-gradient-to-r from-blue-500 to-purple-600' : 'bg-gradient-to-r from-red-500 to-rose-600'
+            theme === 'dark' ? 'bg-gradient-to-r from-amber-300 via-yellow-500 to-amber-600' : 'bg-gradient-to-r from-red-500 to-rose-600'
           }`} />
         </motion.div>
 
@@ -50,12 +50,12 @@ const Achievements = () => {
               className="glass-card glass-card-hover p-8 sm:p-10 rounded-3xl relative overflow-hidden group shadow-2xl"
             >
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
-                <div className={`w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex items-center justify-center text-white shadow-xl flex-shrink-0 group-hover:scale-110 transition-transform duration-300 ${
+                <div className={`w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex items-center justify-center shadow-xl flex-shrink-0 group-hover:scale-110 transition-transform duration-300 ${
                   theme === 'dark'
-                    ? 'bg-gradient-to-tr from-amber-500 via-purple-600 to-blue-600 shadow-purple-600/30'
-                    : 'bg-gradient-to-tr from-red-600 via-rose-600 to-amber-500 shadow-red-500/30'
+                    ? 'bg-gradient-to-tr from-amber-300 via-yellow-500 to-amber-700 text-neutral-950 shadow-amber-500/30'
+                    : 'bg-gradient-to-tr from-red-600 via-rose-600 to-amber-500 text-amber-300 shadow-red-500/30'
                 }`}>
-                  <FaTrophy className="text-3xl sm:text-4xl text-amber-300" />
+                  <FaTrophy className="text-3xl sm:text-4xl" />
                 </div>
 
                 <div className="space-y-3 flex-1">
@@ -76,14 +76,14 @@ const Achievements = () => {
                   </h3>
 
                   <div className={`flex items-center gap-2 text-sm font-medium ${
-                    theme === 'dark' ? 'text-purple-300' : 'text-red-600'
+                    theme === 'dark' ? 'text-amber-300' : 'text-red-600'
                   }`}>
                     <FaBuilding />
                     <span>{item.organization}</span>
                   </div>
 
                   <p className={`text-sm sm:text-base leading-relaxed font-light ${
-                    theme === 'dark' ? 'text-slate-300' : 'text-slate-600'
+                    theme === 'dark' ? 'text-neutral-300' : 'text-slate-600'
                   }`}>
                     {item.description}
                   </p>

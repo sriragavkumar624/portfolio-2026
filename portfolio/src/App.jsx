@@ -27,7 +27,7 @@ function MainApp() {
 
   return (
     <div className={`relative min-h-screen font-['Poppins',sans-serif] transition-colors duration-400 ${
-      theme === 'dark' ? 'bg-[#030712] text-slate-100 selection:bg-purple-500 selection:text-white' : 'bg-white text-slate-900 selection:bg-red-500 selection:text-white'
+      theme === 'dark' ? 'bg-[#050505] text-neutral-100 selection:bg-amber-500 selection:text-black' : 'bg-white text-slate-900 selection:bg-red-500 selection:text-white'
     }`}>
       {/* Loading Animation */}
       <AnimatePresence>

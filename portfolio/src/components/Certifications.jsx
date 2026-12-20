@@ -14,7 +14,7 @@ const Certifications = () => {
 
   return (
     <section id="certifications" className={`py-24 relative z-10 border-t border-b ${
-      theme === 'dark' ? 'bg-slate-950/60 border-slate-900' : 'bg-slate-50 border-red-100'
+      theme === 'dark' ? 'bg-[#0a0a0a]/90 border-amber-500/15' : 'bg-slate-50 border-red-100'
     }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
@@ -27,19 +27,19 @@ const Certifications = () => {
           className="text-center space-y-3 mb-16"
         >
           <span className={`text-xs sm:text-sm font-semibold tracking-widest uppercase ${
-            theme === 'dark' ? 'text-purple-400' : 'text-red-600'
+            theme === 'dark' ? 'text-amber-400' : 'text-red-600'
           }`}>
             Credentials & Achievements
           </span>
           <h2 className={`text-3xl sm:text-5xl font-extrabold ${theme === 'dark' ? 'text-white' : 'text-slate-900'}`}>
             Certifications & <span className={`bg-clip-text text-transparent ${
               theme === 'dark'
-                ? 'bg-gradient-to-r from-blue-400 to-purple-500'
+                ? 'bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-600'
                 : 'bg-gradient-to-r from-red-600 to-rose-600'
             }`}>Training</span>
           </h2>
           <div className={`w-20 h-1 mx-auto rounded-full ${
-            theme === 'dark' ? 'bg-gradient-to-r from-blue-500 to-purple-600' : 'bg-gradient-to-r from-red-500 to-rose-600'
+            theme === 'dark' ? 'bg-gradient-to-r from-amber-300 via-yellow-500 to-amber-600' : 'bg-gradient-to-r from-red-500 to-rose-600'
           }`} />
         </motion.div>
 
@@ -58,37 +58,37 @@ const Certifications = () => {
               >
                 <div>
                   <div className="flex items-center gap-4 mb-4">
-                    <div className={`w-12 h-12 rounded-2xl flex items-center justify-center text-white shadow-lg ${
+                    <div className={`w-12 h-12 rounded-2xl flex items-center justify-center shadow-lg ${
                       theme === 'dark'
-                        ? 'bg-gradient-to-tr from-blue-600 to-purple-600 shadow-purple-500/30'
-                        : 'bg-gradient-to-tr from-red-600 to-rose-500 shadow-red-500/30'
+                        ? 'bg-gradient-to-tr from-amber-400 to-yellow-600 text-neutral-950 shadow-amber-500/30'
+                        : 'bg-gradient-to-tr from-red-600 to-rose-500 text-white shadow-red-500/30'
                     }`}>
                       <IconComp className="text-2xl" />
                     </div>
                     <div>
                       <h3 className={`text-xl font-bold mb-1 ${theme === 'dark' ? 'text-white' : 'text-slate-900'}`}>{cert.title}</h3>
-                      <p className={`text-xs font-medium ${theme === 'dark' ? 'text-purple-300' : 'text-red-600'}`}>{cert.issuer}</p>
+                      <p className={`text-xs font-medium ${theme === 'dark' ? 'text-amber-300' : 'text-red-600'}`}>{cert.issuer}</p>
                     </div>
                   </div>
 
                   <p className={`text-sm leading-relaxed mb-6 font-light ${
-                    theme === 'dark' ? 'text-slate-300' : 'text-slate-600'
+                    theme === 'dark' ? 'text-neutral-300' : 'text-slate-600'
                   }`}>
                     {cert.description}
                   </p>
                 </div>
 
                 <div className={`pt-4 border-t flex items-center justify-between ${
-                  theme === 'dark' ? 'border-slate-800/80' : 'border-red-100'
+                  theme === 'dark' ? 'border-amber-500/15' : 'border-red-100'
                 }`}>
                   <span className={`text-xs font-semibold px-3 py-1 rounded-full border ${
                     theme === 'dark'
-                      ? 'text-emerald-400 bg-emerald-950/40 border-emerald-500/30'
+                      ? 'text-amber-300 bg-amber-500/10 border-amber-500/30'
                       : 'text-red-700 bg-red-50 border-red-200'
                   }`}>
                     Verified Credential
                   </span>
-                  <span className={`text-xs ${theme === 'dark' ? 'text-slate-500' : 'text-slate-400'}`}>{cert.date}</span>
+                  <span className={`text-xs ${theme === 'dark' ? 'text-neutral-500' : 'text-slate-400'}`}>{cert.date}</span>
                 </div>
               </motion.div>
             );
